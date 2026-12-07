@@ -435,6 +435,59 @@ Research the area, verify property documents and choose land that matches your a
       image: 'assets/images/image/blog-image-8.webp',
       date: new Date('2026-11-03')
     },
+    {
+      id: 9,
+      title: 'Karmabhoomi, Nagpur: A Planned Industrial Destination for Growing Businesses',
+      summary: `Every successful business needs the right foundation. Whether you are planning to start a manufacturing unit, establish a warehouse or expand your existing operations, choosing the right industrial location is an important decision. Apart from available land, businesses also need proper roads, electricity, water supply, security and transportation connectivity.
+Understanding these requirements, Mukunda Infraventures presents Karmabhoomi, a 40-acre industrial estate located at Mahalgaon, Nagpur. Designed to support different industrial and business requirements, the project offers industrial plots, ready-possession industrial sheds and essential infrastructure to help businesses establish their operations.`,
+      heading1: 'What Is Karmabhoomi?',
+      paragraph1: `Karmabhoomi is an industrial development by Mukunda Infraventures, planned for businesses looking for suitable industrial spaces in Nagpur. Spread across 40 acres, the project brings together industrial plots and sheds within an organised industrial estate.
+Located within 15 km of Zero Mile, Mahalgaon, the project offers an opportunity for businesses to explore industrial spaces with supporting infrastructure and access to important transportation routes.
+Whether you are planning a manufacturing facility, warehouse or logistics operation, Karmabhoomi offers options worth exploring according to your business requirements.`,
+      heading2: 'What Facilities Does Karmabhoomi Offer?',
+      paragraph2: `An industrial property requires more than just land. The surrounding infrastructure plays an important role in daily business activities. Karmabhoomi includes several facilities designed to support industrial operations.
+1. Industrial Plots and Ready-Possession Sheds — Karmabhoomi offers planned industrial plots for businesses looking to develop their own facilities. It also provides ready-possession industrial sheds for those who prefer an existing structure. These options can be considered by manufacturing, warehousing and logistics businesses.
+2. Wide RCC Internal Roads — Movement of trucks and commercial vehicles is a regular part of industrial operations. Wide RCC internal roads are provided to support heavy vehicle movement, making transportation and material handling more convenient.
+3. Electricity and Transformer Support — Electricity is essential for machinery, equipment and everyday industrial activities. Karmabhoomi lists uninterrupted power supply and transformer support among its infrastructure facilities to address business electricity requirements.
+4. Water Supply and Borewell Access — Water is required for several industrial activities, including manufacturing, cleaning and maintenance. The project provides water supply and borewell access as part of its listed amenities.
+5. Security and CCTV Surveillance — The safety of industrial premises, equipment and materials is an important consideration. Karmabhoomi includes 24-hour security and CCTV surveillance to support monitoring and security within the estate.
+6. Parking and Fire Safety — Dedicated parking facilities for trucks and commercial vehicles help accommodate transportation requirements. The project also lists fire safety systems and emergency response facilities as part of its amenities.
+7. Rainwater Harvesting and Green Spaces — Rainwater harvesting and drainage facilities support organised water management. Green zones and plantation also add a natural element to the industrial development.
+8. Internet and Communication Facilities — Modern businesses depend on digital connectivity for communication, coordination and daily operations. Karmabhoomi also lists high-speed internet and communication lines among its infrastructure provisions.`,
+      heading3: 'Location Advantages of Karmabhoomi, Mahalgaon',
+      paragraph3: `Location plays an important role when selecting industrial property. Karmabhoomi is situated at Mahalgaon, Nagpur, within 15 km of Zero Mile.
+Its connectivity to important highways, railway facilities and the airport can be useful for businesses involved in manufacturing, distribution and logistics.
+Highway access supports the movement of raw materials and finished products, while railway connectivity can benefit businesses involved in goods transportation. Airport connectivity can also support business travel and certain transportation requirements.`,
+      heading4: 'Who Can Consider Karmabhoomi?',
+      paragraph4: `Karmabhoomi can be explored by different types of businesses depending on their space and infrastructure requirements.
+•	Manufacturing Units: Businesses looking for industrial space to establish production facilities.
+•	Warehousing Businesses: Companies requiring storage space for raw materials, inventory and finished goods.
+•	Logistics Companies: Businesses involved in transportation, distribution and goods handling.
+•	Growing Enterprises: Industrial businesses planning to establish or expand their operations in Nagpur.
+The suitability of individual plots and sheds depends on the proposed business activity and applicable permissions.`,
+      heading5: 'Why Explore Karmabhoomi by Mukunda Infraventures?',
+      paragraph5: `Choosing industrial property involves evaluating several factors, including location, infrastructure, accessibility and future operational requirements.
+Karmabhoomi brings these considerations together through its 40-acre industrial development, offering industrial plots, ready-possession sheds, internal RCC roads, electricity support, water facilities, security and vehicle parking.
+The project is registered under Maharashtra RERA with registration number P50500055060, which prospective buyers can verify through the official RERA portal.`,
+      heading6: 'Explore Industrial Opportunities at Karmabhoomi!',
+      paragraph6: `Finding the right industrial space can be an important step towards establishing or expanding your business. With planned industrial plots, ready-possession sheds and supporting infrastructure, Karmabhoomi by Mukunda Infraventures offers an industrial development opportunity at Mahalgaon, Nagpur.
+If you are looking for industrial land or shed options for your business, connect with Mukunda Infraventures to understand the available options, pricing and project details.
+Enquire Today and Explore Karmabhoomi for Your Business Requirements!`,
+      heading7: '',
+      paragraph7: '',
+      heading8: '',
+      paragraph8: '',
+      heading9: '',
+      paragraph9: '',
+      heading10: '',
+      paragraph10: '',
+      heading11: '',
+      paragraph11: '',
+      heading12: '',
+      paragraph12: '',
+      image: 'assets/images/image/karmabhoomi-industrial-nagpur.webp',
+      date: new Date('2026-12-07')
+    },
   ];
 
   getBlogs(): Blog[] {
