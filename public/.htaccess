@@ -23,9 +23,6 @@ ErrorDocument 404 /404/index.html
   RewriteRule ^commercial-plots/plots-in-nagpur/?$ /location/plots-in-nagpur [R=301,L]
   RewriteRule ^commercial-plots/warehouses-in-nagpur/?$ /location/warehouses-in-nagpur [R=301,L]
 
-  # 3b. /blog/some-slug -> /some-slug (server-side 301)
-  RewriteRule ^blog/([^/]+)/?$ /$1 [R=301,L]
-
   # 4. /vraj/ -> /vraj (single redirect, same as canonical)
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^(.+)/$ /$1 [R=301,L]
@@ -42,10 +39,10 @@ ErrorDocument 404 /404/index.html
   # 7. Missing files in assets: genuine 404
   RewriteRule ^assets/ - [R=404,L]
 
-  # 8. Angular-only routes (login, admin, terms, privacy, blog detail /slug)
+  # 8. Angular-only routes (login, admin, terms, privacy, blog detail /blog/id)
   #    Slugs may contain a dot; missing files (by extension) still give 404
   RewriteCond %{REQUEST_URI} !\.(?:html?|css|js|mjs|map|json|xml|txt|pdf|png|jpe?g|gif|webp|avif|svg|ico|mp4|webm|woff2?|ttf|eot|php)$ [NC]
-  RewriteRule ^(login|admin(/.*)?|[^/]+)/?$ index.html [L]
+  RewriteRule ^(login|admin(/.*)?|blog/[^/]+|[^/]+)/?$ index.html [L]
 
   # 9. Everything else: genuine 404
   RewriteRule ^ - [R=404,L]
